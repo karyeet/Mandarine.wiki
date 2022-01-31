@@ -63,7 +63,7 @@ then
   >Joins your voice channel.
 
 * leave / disconnect
-  >Disconnects from your voice channel.
+  >Disconnects from your voice channel and clears the queue.
 
 
 ***
