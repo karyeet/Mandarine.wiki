@@ -27,8 +27,8 @@ then
 
 ## Setting up Spotify (not needed for listen along)
 1. Open terminal in the project directory
-3. Run the node REPL `node`
-2. Type `require("play-dl").authorize()` and follow the steps
+2. Run the node REPL `node`
+3. Type `require("play-dl").authorize()` and follow the steps
 
 ***
 
