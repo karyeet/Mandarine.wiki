@@ -16,8 +16,8 @@ then
 
 1. Download the Zip Archive
 2. Unzip archive to a directory of your choosing
-3. Create a file called .env in the directory and write `token=yourBotToken` to the file
-    1. Get your bot token from the discord developer dashboard
+3. Make a copy of [config.json.example](https://github.com/karyeet/Mandarine/blob/main/config.json.example) called config.json in the same directory. Fill in the config.
+    - If you are not using voice commands, you do not need to fill in the filenames or the keys for it. Just set it to false.
 4. Open command prompt or terminal in the chosen directory
 5. Run `npm install`
 5. To start the bot run `node .` or `npm start`
